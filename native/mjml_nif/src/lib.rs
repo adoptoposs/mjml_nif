@@ -30,7 +30,7 @@ pub struct ParserOptions<'a> {
     pub args: Vec<Term<'a>>,
 }
 
-#[rustler::nif]
+#[rustler::nif(schedule = "DirtyCpu")]
 pub fn to_html<'a>(
     env: Env<'a>,
     mjml: String,
