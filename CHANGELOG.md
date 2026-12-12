@@ -12,15 +12,26 @@ I.e. `mjml_nif 0.x` versions use mrml versions `>= 0.1, < 1.0.0`, and `mjml_nif 
 
 --
 
+## [6.1.0] - 2026-12-12
+
+### Changed
+
+- Schedule Mjml.Native.to_html/3 on DirtyCpu scheduler ([#226](https://github.com/adoptoposs/mjml_nif/pull/226))
+- Use rustler v0.38
+- Use [Rustler Precompiled v0.10.1](https://github.com/philss/rustler_precompiled/blob/main/CHANGELOG.md#0101---2026-10-24)
+- Drop support for Elixir v1.15 (rustler_precompiled v0.10.1 does not support it anymore)
+
+
 ## [6.0.0] - 2026-05-16
 
-## Changed
+### Changed
 
 - Use [mrml] v6.0.1, which adds CSS inlining support for mj-style with inline attribute, allows mj-include directly inside mjml, and provides some more fixes (see their [release log v6.0.0](https://github.com/jdrouet/mrml/releases/tag/mrml-v6.0.0) and [release log v6.0.1](https://github.com/jdrouet/mrml/releases/tag/mrml-v6.0.1), also see [mrml diff v5.1.0..v6.0.1][mrml-v5.1.0-v6.0.1]).
 - Use rustler v0.37.4
 - Use [Rustler Precompiled v0.9.0](https://github.com/philss/rustler_precompiled/blob/main/CHANGELOG.md#090---2026-03-26)
 
 There's no breaking changes on our side.
+
 
 ## [5.3.1] - 2026-02-13
 
@@ -247,7 +258,8 @@ There's no breaking changes on our side.
 ## [0.1.0] – 2020-07-19
 Initial release
 
-[Unreleased]: https://github.com/adoptoposs/mjml_nif/compare/v6.0.0...HEAD
+[Unreleased]: https://github.com/adoptoposs/mjml_nif/compare/v6.1.0...HEAD
+[6.1.0]: https://github.com/adoptoposs/mjml_nif/compare/v6.0.0...v6.1.0
 [6.0.0]: https://github.com/adoptoposs/mjml_nif/compare/v5.3.1...v6.0.0
 [5.3.1]: https://github.com/adoptoposs/mjml_nif/compare/v5.3.0...v5.3.1
 [5.3.0]: https://github.com/adoptoposs/mjml_nif/compare/v5.2.0...v5.3.0
