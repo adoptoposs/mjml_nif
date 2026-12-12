@@ -22,23 +22,19 @@ jobs:
       # For compatibility between Elixir & Erlang/OTP see
       # https://hexdocs.pm/elixir/compatibility-and-deprecations.html#compatibility-between-elixir-and-erlang-otp
       matrix:
-        otp: [24.3, 25.3, 26.2, 27.0, 28.0]
-        elixir: [1.15.8, 1.16.3, 1.17.3, 1.18.4]
+        otp: [27.3, 28.5, 29.2]
+        elixir: [1.17.3, 1.18.6, 1.19.7, 1.20.5]
         exclude:
-          - otp: 28.0
+          - otp: 28.5
             elixir: 1.17.3
-          - otp: 28.0
-            elixir: 1.16.3
-          - otp: 28.0
-            elixir: 1.15.8
-          - otp: 27.0
-            elixir: 1.15.8
-          - otp: 27.0
-            elixir: 1.16.3
-          - otp: 24.3
+          - otp: 28.5
+            elixir: 1.18.6
+          - otp: 29.2
             elixir: 1.17.3
-          - otp: 24.3
-            elixir: 1.18.4
+          - otp: 29.2
+            elixir: 1.18.6
+          - otp: 29.2
+            elixir: 1.19.7
 
     steps:
       - uses: actions/checkout@v7
