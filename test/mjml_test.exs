@@ -42,7 +42,7 @@ defmodule MjmlTest do
 
   test "fails to parse invalid MJML" do
     assert {:error, message} = Mjml.to_html("<mjml><mjml>")
-    assert String.starts_with?(message, "unexpected element")
+    assert String.starts_with?(message, "unexpected end of stream in root template")
 
     assert {:error, message} = Mjml.to_html("not MJML")
     assert String.starts_with?(message, "unable to parse next template in root template")
