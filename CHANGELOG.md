@@ -10,7 +10,12 @@ I.e. `mjml_nif 0.x` versions use mrml versions `>= 0.1, < 1.0.0`, and `mjml_nif 
 
 ## [Unreleased]
 
---
+### Changed
+
+- Use [mrml] v7.0.0 (see their [release log](https://github.com/jdrouet/mrml/releases/tag/mrml-v7.0.0), also see [mrml diff v6.0.1..v7.0.0][mrml-v6.0.1-v7.0.0]).
+
+There's no breaking changes on our side.
+
 
 ## [6.1.0] - 2026-12-12
 
@@ -295,6 +300,7 @@ Initial release
 [0.1.0]: https://github.com/adoptoposs/mjml_nif/compare/e77d33e9bcb58e0e2e9e522322d97ebdcb212618...v0.1.0
 [mrml]: https://github.com/jdrouet/mrml
 
+[mrml-v6.0.1-v7.0.0]: https://github.com/jdrouet/mrml/compare/mrml-v6.0.1...mrml-v7.0.0
 [mrml-v5.1.0-v6.0.1]: https://github.com/jdrouet/mrml/compare/mrml-v5.1.0...mrml-v6.0.1
 [mrml-v5.0.0-v5.1.0]: https://github.com/jdrouet/mrml/compare/mrml-v5.0.0...mrml-v5.1.0
 [mrml-v4.0.1-v5.0.0]: https://github.com/jdrouet/mrml/compare/mrml-v4.0.1...mrml-v5.0.0
