@@ -7,6 +7,7 @@ use std::borrow::Cow;
 use std::borrow::Cow::Owned;
 use std::collections::HashMap;
 use std::path::PathBuf;
+use std::env;
 
 mod atoms {
     rustler::atoms! {
@@ -119,9 +120,17 @@ fn include_loader_option<'a>(
 
 fn include_loader_path<'a>(args: &Vec<Term<'a>>) -> PathBuf {
     match args.first() {
-        Some(path) => path
-            .decode::<String>()
-            .map_or(PathBuf::default(), |path| PathBuf::from(path)),
+        Some(path) => {
+            let path = path
+                .decode::<String>()
+                .map_or(PathBuf::default(), |path| PathBuf::from(path));
+
+            if path.is_absolute() {
+                path
+            } else {
+                env::current_dir().unwrap_or_default().join(path)
+            }
+        }
         _ => PathBuf::default(),
     }
 }
